@@ -13,9 +13,9 @@
  - You should create an account in Trello also. We manage project updated here 
  - Trello is part of **Atlassian** now, so it might ask you to create account in **Atlassian** also. Please do create there also 
  - In case if you cannot loggin, please contact admin to provide access to Trello
- - **Use Trello username as firstname.lastname_precizelabs**
+ - Use Trello username as **firstname.lastname_precizelabs**
  - ![](https://raw.githubusercontent.com/precizelabs/General/master/ForEmployees/NewEmployee/Images/trello-change-username.png)
 
 ### Creating account in Github (For developers only)
- - **Use GitHub username as name-precizelabs**
+ - Use GitHub username as **name-precizelabs**
  - In case if you cannot loggin or access, please contact admin to provide access to GitHub
