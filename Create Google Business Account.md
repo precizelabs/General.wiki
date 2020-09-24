@@ -12,5 +12,5 @@
  - then continue the steps and create account 
  - Provide your phone number also 
  - Don't forget to turn on sync 
- - When ever you need new password for any other account, please use google password generator as below 
+ - When ever you need new password for any other account, please use google password generator as below. Right click in the edit box to see **Suggest password** option 
  - ![](https://raw.githubusercontent.com/precizelabs/General/master/ForEmployees/NewEmployee/Images/add-new-google-profile-password-gen.png)
