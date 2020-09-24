@@ -1,6 +1,7 @@
- - [Createing Google Business Account](https://github.com/precizelabs/General/wiki/Create-Google-Business-Account)
+ - [**Createing Google Business Account**](https://github.com/precizelabs/General/wiki/Create-Google-Business-Account)
  - You should use this account to login/signup.
  - To access your company email [click here](https://webmail.precizelabs.com)
+ - **Be very carefull of spam mails, never ever click any link from unauthorized emails**
  - Bookmark all the links into google chrome if required  
  
  ### Creating Slack Account
@@ -16,3 +17,5 @@
  - ![](https://raw.githubusercontent.com/precizelabs/General/master/ForEmployees/NewEmployee/Images/trello-change-username.png)
 
 ### Creating account in Github (For developers only)
+ - **Use GitHub username as name-precizelabs**
+ - In case if you cannot loggin or access, please contact admin to provide access to GitHub
