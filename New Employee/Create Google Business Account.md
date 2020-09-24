@@ -1,4 +1,4 @@
-# Creating new Google Business Account    
+
  - Open Google Chrome 
  - Click the user list icon at top right 
  - From there, click the Add button 
