@@ -1,5 +1,5 @@
- - [**Createing Google Business Account**](https://github.com/precizelabs/General/wiki/Create-Google-Business-Account)
- - You should use this account to login/signup.
+ - [**You should create a Google Business Account**](https://github.com/precizelabs/General/wiki/Create-Google-Business-Account)
+ - You should only use this account to login/signup.
  - To access your company email [click here](https://webmail.precizelabs.com)
  - **Be very carefull of spam mails, never ever click any link from unauthorized emails**
  - Bookmark all the links into google chrome if required  
