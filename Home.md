@@ -1,1 +1,1 @@
-Welcome to the General wiki!
+ - [Create Google Business Account](https://github.com/precizelabs/General/wiki/Create-Google-Business-Account)
