@@ -8,8 +8,9 @@
  - Then navigate to this address to create new account `https://accounts.google.com/signup`
  - Click `Use my current email address instead` to use company email address 
  - ![](https://raw.githubusercontent.com/precizelabs/General/master/ForEmployees/NewEmployee/Images/add-new-google-profile-switch-to-company-email.png)
+ - Enter your business email address `username@precizelabs.com` here 
  - then continue the steps and create account 
  - Provide your phone number also 
  - Don't forget to turn on sync 
- - When ever you need new password, please use google password generator as below 
+ - When ever you need new password for any other account, please use google password generator as below 
  - ![](https://raw.githubusercontent.com/precizelabs/General/master/ForEmployees/NewEmployee/Images/add-new-google-profile-password-gen.png)
